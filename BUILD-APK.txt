@@ -1,0 +1,16 @@
+NEXO EDITOR — QUICK BUILD
+
+Upload the extracted contents of this folder to your GitHub repository root.
+Do not upload the ZIP itself as a single file.
+
+Required root entries:
+  app/
+  .github/workflows/android-build.yml
+  build.gradle.kts
+  settings.gradle.kts
+  gradle.properties
+
+Push to main or master, then open Actions and download the artifact:
+  NEXO-EDITOR-debug-apk
+
+APK filename inside the artifact: app-debug.apk
